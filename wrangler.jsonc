@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "curly-salad-9732",
+  "compatibility_date": "2026-04-25",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "nitro"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
